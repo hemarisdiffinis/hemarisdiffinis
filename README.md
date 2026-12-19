@@ -5,7 +5,7 @@
 
 
 <p align=center> $\textcolor{#60476e}{\textsf{Ven / Vick / Lianxia | She/Her | 19 years old.}}$
-<p align=center><img width="898" src="(https://i.postimg.cc/26WC7DXd/sibbih.png)"></p>
+<p align=center> <img src=https://i.postimg.cc/kgwddyHT/sibbih.png)"></p>
 <p align=center>$\textcolor{#60476e}{\textsf{【Freelance illustrator； Vgen@Emitvensugarti | Toyhou.se@SnowberryVernia 】}}$</p>
 
 I'm a lesbian, i love alot of fandoms/characters most notably on Silver Palace, Reverse1999, and Umamusume. 我的中文不好. I'm mostly in ponytown with my brother or some friends hanging out with me, feel free to approach me since i don't really mind unless you're really weird about it. I don't mind chatting unless i'm tired, or the topic's too uncomfortable for me. Plus, i could use more friends...
