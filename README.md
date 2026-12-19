@@ -1,7 +1,7 @@
 # $\Large\color{#60476e}{\textsf{莲霞 | VENSU}}$ 
-[![Thought and Memory.](https://i.ibb.co/GfvwcZ70/hugmuni.png)]([https://www.youtube.com/watch?v=MYiQuNAuvJI)
+[![Thought and Memory.](https://i.ibb.co/GfvwcZ70/hugmuni.png)]
 
-> "On either side of the glass, the reflection and its source each become the other's assistant, detective, cause, and effect.." -The Doppelganger Mystery
+> "On either side of the glass, the reflection and its source each become the other's assistant, detective, cause, and effect.." -[The Doppelganger Mystery](https://www.youtube.com/watch?v=MYiQuNAuvJI)
 
 
 <p align=center> $\textcolor{#60476e}{\textsf{Ven / Vick / Lianxia | She/Her | 19 years old.}}$
