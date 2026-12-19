@@ -12,4 +12,4 @@ I'm a lesbian, i love alot of fandoms/characters most notably on Reverse1999, an
 > You're free to cuddle and hug me, if that's what you prefer. And pleaseee int with me!
 ; [Atabook Guestbook](https://vensu.atabook.org/)! Totally free to leave a messsage c:
 
-<img width="140" src="https://komarev.com/ghpvc/?username=hemarisdiffinis&color=b00b1e" alt="views count">
+<img width="140" src="https://komarev.com/ghpvc/?username=hemarisdiffinis&color=60476e" alt="views count">
