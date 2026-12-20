@@ -12,7 +12,7 @@ I'm a lesbian, i love alot of fandoms/characters most notably on Silver Palace, 
 > You're free to cuddle and hug me, if that's what you prefer. And pleaseee int with me!
 ; [Atabook Guestbook](https://vensu.atabook.org/)! Totally free to leave a messsage c:
 
-<p align=center>$\textcolor{#60476e}{\textsf{【DNI】}}$</p>；
+$\textcolor{#60476e}{\textsf{【DNI】}}$；
 - Basic DNI criteria, Zionists, proshippers (especially incest or minorxadult🙅‍♀️🙅‍♀️🙅‍♀️) , homophobes, transphobes, misogynists. 
 I will block you on the spot if ever i encounter you. 
 
