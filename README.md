@@ -13,7 +13,7 @@ I'm a lesbian, i love alot of fandoms/characters most notably on Silver Palace, 
 ; [Atabook Guestbook](https://vensu.atabook.org/)! Totally free to leave a messsage c:
 
 $\textcolor{#60476e}{\textsf{【DNI】}}$；
-- Basic DNI criteria, Zionists, proshippers (especially incest or minorxadult🙅‍♀️🙅‍♀️🙅‍♀️) , homophobes, transphobes, misogynists. 
+- ⟢Basic DNI criteria, Zionists, proshippers (especially incest or minorxadult🙅‍♀️🙅‍♀️🙅‍♀️) , homophobes, transphobes, misogynists. 
 I will block you on the spot if ever i encounter you. 
 
 <img width="140" src="https://komarev.com/ghpvc/?username=hemarisdiffinis&color=60476e" alt="views count">
